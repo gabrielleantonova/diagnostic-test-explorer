@@ -18,6 +18,14 @@ A test that is 90% sensitive and 95% specific sounds excellent. Used to screen a
 where 2% have the disease, only about 27% of positive results are true positives. This is
 often misunderstood, including by health professionals.
 
+## Why I built this
+
+As a medical laboratory scientist in a hospital lab, I saw that some test reports came
+with basic interpretive comments for clinicians, but nothing that explained why the same
+result can mean something very different depending on who is being tested. After studying
+this in more depth during my Master of Global Health, I built this tool to make the
+relationship between prevalence and predictive value visible and easy to explore.
+
 ## What the tool does
 
 **Inputs:** sensitivity, specificity, prevalence, and number of people screened (default 1,000)
@@ -65,14 +73,6 @@ R and [Shiny](https://shiny.posit.co/), using base R graphics. Deployed on
 
 To run it locally: install R and the `shiny` package, download `app.R`, and run
 `shiny::runApp()` from the same folder.
-
-## Why I built this
-
-As a medical laboratory scientist in a hospital lab, I saw that some test reports came
-with basic interpretive comments for clinicians, but nothing that explained why the same
-result can mean something very different depending on who is being tested. After studying
-this in more depth during my Master of Global Health, I built this tool to make the
-relationship between prevalence and predictive value visible and easy to explore.
 
 ## About
 
